@@ -1,0 +1,76 @@
+const fs = require('fs');
+const path = require('path');
+
+const DATA_DIR = path.join(__dirname);
+
+function readJSON(filename) {
+  const filePath = path.join(DATA_DIR, filename);
+  const raw = fs.readFileSync(filePath, 'utf-8');
+  return JSON.parse(raw);
+}
+
+function writeJSON(filename, data) {
+  const filePath = path.join(DATA_DIR, filename);
+  fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + '\n');
+}
+
+function getAllTasks() {
+  return readJSON('tasks.json');
+}
+
+function getTaskById(id) {
+  const tasks = getAllTasks();
+  return tasks.find(t => t.id === id) || null;
+}
+
+function createTask(task) {
+  const tasks = getAllTasks();
+  tasks.push(task);
+  writeJSON('tasks.json', tasks);
+  return task;
+}
+
+function updateTask(id, updates) {
+  const tasks = getAllTasks();
+  const idx = tasks.findIndex(t => t.id === id);
+  if (idx === -1) return null;
+  tasks[idx] = { ...tasks[idx], ...updates, updatedAt: new Date().toISOString() };
+  writeJSON('tasks.json', tasks);
+  return tasks[idx];
+}
+
+function deleteTask(id) {
+  const tasks = getAllTasks();
+  const idx = tasks.findIndex(t => t.id === id);
+  if (idx === -1) return false;
+  tasks.splice(idx, 1);
+  writeJSON('tasks.json', tasks);
+  return true;
+}
+
+function getAllUsers() {
+  return readJSON('users.json');
+}
+
+function getUserById(id) {
+  const users = getAllUsers();
+  return users.find(u => u.id === id) || null;
+}
+
+function createUser(user) {
+  const users = getAllUsers();
+  users.push(user);
+  writeJSON('users.json', users);
+  return user;
+}
+
+module.exports = {
+  getAllTasks,
+  getTaskById,
+  createTask,
+  updateTask,
+  deleteTask,
+  getAllUsers,
+  getUserById,
+  createUser,
+};

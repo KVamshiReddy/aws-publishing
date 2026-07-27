@@ -1,0 +1,121 @@
+[
+  {
+    "id": "t-001",
+    "title": "Set up project repository",
+    "description": "Initialize the Git repo, add .gitignore, and create the initial project structure.",
+    "status": "done",
+    "priority": "high",
+    "assignee": "u-001",
+    "tags": [
+      "setup",
+      "infrastructure"
+    ],
+    "createdAt": "2025-01-15T09:00:00Z",
+    "updatedAt": "2025-01-15T14:30:00Z"
+  },
+  {
+    "id": "t-002",
+    "title": "Design API schema",
+    "description": "Define the REST endpoints, request/response shapes, and error format.",
+    "status": "done",
+    "priority": "high",
+    "assignee": "u-002",
+    "tags": [
+      "design",
+      "api"
+    ],
+    "createdAt": "2025-01-16T10:00:00Z",
+    "updatedAt": "2025-01-17T11:00:00Z"
+  },
+  {
+    "id": "t-003",
+    "title": "Implement task CRUD endpoints",
+    "description": "Build GET, POST, PUT, DELETE for /api/tasks with JSON file persistence.",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "u-001",
+    "tags": [
+      "backend",
+      "api"
+    ],
+    "createdAt": "2025-01-18T08:00:00Z",
+    "updatedAt": "2025-01-20T16:45:00Z"
+  },
+  {
+    "id": "t-004",
+    "title": "Add user management",
+    "description": "Create user endpoints and link tasks to users via assignee field.",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "u-003",
+    "tags": [
+      "backend",
+      "users"
+    ],
+    "createdAt": "2025-01-19T09:00:00Z",
+    "updatedAt": "2025-01-21T10:00:00Z"
+  },
+  {
+    "id": "t-005",
+    "title": "Write API documentation",
+    "description": "Document all endpoints with examples in the README.",
+    "status": "todo",
+    "priority": "medium",
+    "assignee": "u-002",
+    "tags": [
+      "docs"
+    ],
+    "createdAt": "2025-01-20T08:00:00Z",
+    "updatedAt": "2025-01-20T08:00:00Z"
+  },
+  {
+    "id": "t-006",
+    "title": "Add input validation",
+    "description": "Validate request bodies for task creation and updates. Reject malformed data.",
+    "status": "todo",
+    "priority": "high",
+    "assignee": null,
+    "tags": [
+      "backend",
+      "security"
+    ],
+    "createdAt": "2025-01-21T09:00:00Z",
+    "updatedAt": "2025-01-21T09:00:00Z",
+    "comments": [
+      {
+        "id": "c-bfd3377b",
+        "text": "sdsd",
+        "author": "u-001",
+        "timestamp": "2026-05-04T01:16:36.800Z"
+      }
+    ]
+  },
+  {
+    "id": "t-007",
+    "title": "Set up CI/CD pipeline",
+    "description": "Configure GitHub Actions for linting, testing, and deployment.",
+    "status": "todo",
+    "priority": "medium",
+    "assignee": null,
+    "tags": [
+      "devops",
+      "infrastructure"
+    ],
+    "createdAt": "2025-01-21T10:00:00Z",
+    "updatedAt": "2025-01-21T10:00:00Z"
+  },
+  {
+    "id": "t-008",
+    "title": "Add search functionality",
+    "description": "Allow filtering tasks by status, priority, assignee, and free-text search.",
+    "status": "todo",
+    "priority": "low",
+    "assignee": null,
+    "tags": [
+      "backend",
+      "feature"
+    ],
+    "createdAt": "2025-01-22T08:00:00Z",
+    "updatedAt": "2025-01-22T08:00:00Z"
+  }
+]

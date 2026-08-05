@@ -1,0 +1,28 @@
+# Frontend
+frontend-vamshi/node_modules/
+frontend-vamshi/dist/
+frontend-vamshi/.vite/
+
+# Backend build output
+java-backend/target/
+
+# Environment files (never commit secrets)
+.env
+java-backend/.env
+backend/.env
+
+# Data files (generated, not source)
+backend/data/
+java-backend/data/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

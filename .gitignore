@@ -9,10 +9,8 @@ java-backend/target/
 # Environment files (never commit secrets)
 .env
 java-backend/.env
-backend/.env
 
 # Data files (generated, not source)
-backend/data/
 java-backend/data/
 
 # IDE

@@ -26,17 +26,16 @@ public class Application {
     }
 
     /**
-     * Looks for a .env file in three candidate locations relative to the working directory
-     * (for both running from the java-backend folder and from the project root).
+     * Looks for a .env file in two candidate locations relative to the working directory
+     * (the app is expected to run from the java-backend folder).
      * Stops at the first file found and reads it line by line.
      * Each KEY=VALUE pair is set as a JVM system property, but only if the key is not
      * already present as a real OS environment variable — real env always wins.
      */
     private static void loadDotEnv() {
         String[] envPaths = {
-            "../backend/.env",   // when running from java-backend/
-            "../.env",           // when running from comp-ledger/
-            ".env"               // when running from the project root
+            "../.env",           // shared .env at the repo root
+            ".env"               // when running from java-backend/
         };
 
         for (String path : envPaths) {

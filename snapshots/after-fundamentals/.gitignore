@@ -1,9 +1,0 @@
-node_modules/
-package-lock.json
-.DS_Store
-
-# Claude Code local files (personal, not shared)
-.claude/CLAUDE.md
-.claude/settings.local.json
-MEMORY.md
-.env*
